@@ -5,8 +5,13 @@
   "author": {
     "name": "Tobias Zimmermann"
   },
+  "homepage": "https://github.com/Berkham/zskills",
+  "repository": "https://github.com/Berkham/zskills",
   "license": "MIT",
-  "keywords": ["skills", "writing"],
+  "keywords": [
+    "skills",
+    "writing"
+  ],
   "skills": [
     "./skills/writing/writing-feedback",
     "./skills/writing/writing-lesson"

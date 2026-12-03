@@ -18,13 +18,13 @@ Both skills share a progress log at `~/.claude/writing-log.md`. It stays on your
 As a Claude Code plugin (all skills):
 
 ```
-/plugin install zskills --marketplace <owner>/<repo>
+/plugin install zskills --marketplace Berkham/zskills
 ```
 
 Or pick single skills: copy (or symlink) their folders into `~/.claude/skills/` for all projects, or into a project's `.claude/skills/`:
 
 ```sh
-git clone <repo-url> zskills
+git clone https://github.com/Berkham/zskills.git
 mkdir -p ~/.claude/skills
 ln -s "$PWD/zskills/skills/writing/writing-feedback" ~/.claude/skills/
 ln -s "$PWD/zskills/skills/writing/writing-lesson" ~/.claude/skills/
