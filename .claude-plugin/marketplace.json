@@ -1,0 +1,15 @@
+{
+  "name": "zskills",
+  "owner": {
+    "name": "Tobias Zimmermann"
+  },
+  "description": "Claude Code skills grouped by topic, as an installable plugin.",
+  "plugins": [
+    {
+      "name": "zskills",
+      "source": "./",
+      "description": "Claude Code skills grouped by topic, starting with writing coaching.",
+      "keywords": ["skills", "writing"]
+    }
+  ]
+}
