@@ -8,20 +8,20 @@ A collection of [Claude Code skills](https://docs.claude.com/en/docs/claude-code
 
 | Skill | Invoked | What it does |
 |---|---|---|
-| [`writing-feedback`](skills/writing/writing-feedback/SKILL.md) | Automatically, when you ask for feedback on your own text | Coaches instead of rewriting: flags grammar mistakes (with the rule), overly long or convoluted sentences, and unclear passages. It explains why each one is a problem, but only suggests new wording for length and clarity when you ask. Logs findings to track your progress. |
-| [`writing-lesson`](skills/writing/writing-lesson/SKILL.md) | Manually, `/writing-lesson` | An interactive lesson on your most frequent mistakes from the log, in one language, with exercises built from your own sentences. |
+| [`writing-feedback`](skills/writing/writing-feedback/SKILL.md) | Automatically, when you ask for feedback on your own text | Flags grammar mistakes, long or convoluted sentences, and unclear passages, and explains why each one is a problem. It corrects grammar and names the rule. It suggests new wording for long or unclear passages only when you ask. It writes every finding to the progress log. |
+| [`writing-lesson`](skills/writing/writing-lesson/SKILL.md) | When you type `/writing-lesson` | Teaches one of your most frequent mistakes from the progress log, in one language. You practice by rewriting sentences from your own texts. |
 
-Both skills share a progress log at `~/.claude/writing-log.md`. It stays on your machine and contains short quotes from the texts you had reviewed.
+Both skills share a progress log at `~/.claude/writing-log.md`. It stays on your machine and contains short quotes from the texts it reviewed.
 
 ## Installation
 
-As a Claude Code plugin (all skills):
+Install all skills as a Claude Code plugin:
 
 ```
 /plugin install zskills --marketplace Berkham/zskills
 ```
 
-Or pick single skills: copy (or symlink) their folders into `~/.claude/skills/` for all projects, or into a project's `.claude/skills/`:
+To install single skills, symlink their folders into `~/.claude/skills/` for all projects, or into a project's `.claude/skills/` for one project:
 
 ```sh
 git clone https://github.com/Berkham/zskills.git
@@ -36,7 +36,7 @@ ln -s "$PWD/zskills/skills/writing/writing-lesson" ~/.claude/skills/
 skills/<topic>/<skill-name>/SKILL.md
 ```
 
-Each skill lives in its own folder under a topic folder. Skill names are unique across topics, since Claude Code installs them into one flat directory. A new skill must also be listed under `skills` in [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) to ship with the plugin.
+Each skill lives in its own folder under a topic folder. Skill names must be unique across topics, because Claude Code installs all skills into one flat directory. The plugin includes a skill only if [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) lists it under `skills`.
 
 ## License
 
