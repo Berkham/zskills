@@ -8,7 +8,7 @@ A collection of [Claude Code skills](https://docs.claude.com/en/docs/claude-code
 
 | Skill | Invoked | What it does |
 |---|---|---|
-| [`writing-feedback`](skills/writing/writing-feedback/SKILL.md) | Automatically, when you ask for feedback on your own text | Flags grammar mistakes, long or convoluted sentences, and unclear passages, and explains why each one is a problem. It corrects grammar and names the rule. It suggests new wording for long or unclear passages only when you ask. It writes every finding to the progress log. |
+| [`writing-feedback`](skills/writing/writing-feedback/SKILL.md) | Automatically, when you ask for feedback on your own text | Flags grammar mistakes, long or convoluted sentences, unclear passages, and wording the reader may take the wrong way, and explains why each one is a problem. It corrects grammar and names the rule. It says how the text as a whole will likely come across. It suggests new wording for long, unclear or easily misread passages only when you ask. It writes every finding to the progress log. |
 | [`writing-lesson`](skills/writing/writing-lesson/SKILL.md) | When you type `/writing-lesson` | Teaches one of your most frequent mistakes from the progress log, in one language. You practice by rewriting sentences from your own texts. |
 
 Both skills share a progress log at `~/.claude/writing-log.md`. It stays on your machine and contains short quotes from the texts it reviewed.
