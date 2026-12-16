@@ -1,6 +1,6 @@
 {
   "name": "zskills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Claude Code skills grouped by topic, starting with writing coaching.",
   "author": {
     "name": "Tobias Zimmermann"
@@ -10,10 +10,16 @@
   "license": "MIT",
   "keywords": [
     "skills",
-    "writing"
+    "writing",
+    "pull-requests",
+    "code-review",
+    "conventional-commits"
   ],
   "skills": [
     "./skills/writing/writing-feedback",
-    "./skills/writing/writing-lesson"
+    "./skills/writing/writing-lesson",
+    "./skills/coding/write-pr-description",
+    "./skills/coding/change-impact",
+    "./skills/coding/write-commit-message"
   ]
 }
